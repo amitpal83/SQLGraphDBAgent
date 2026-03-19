@@ -1,0 +1,30 @@
+# python-dotenv
+# streamlit
+# langchain
+# langchain-community
+# langchain-openai
+# pymysql
+# requests
+# python-dotenv
+# cryptography
+# langsmith
+# rdflib
+
+
+# Core Environment
+python-dotenv>=1.0.1
+streamlit>=1.32.0
+
+# LangChain Ecosystem (Pinned for Stability)
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.5
+langchain-core>=0.1.23
+langsmith>=0.1.0
+
+# Database & Graph Drivers
+pymysql>=1.1.0
+cryptography>=42.0.0
+rdflib>=7.0.0
+requests>=2.31.0
+
